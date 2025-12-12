@@ -1,0 +1,156 @@
+body {
+    background-color: #85baf8;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+    scroll-behavior: smooth;
+}
+#inicio {
+    background-image: url("./img/fondo/Monlau.jpg");
+    background-size: cover;
+}
+#nombre-barras {
+    background-color: #f0f0f0;
+    padding: 0.5%;
+}
+#nombre {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #333333;
+}
+
+html {
+    scroll-behavior: smooth;
+    height: 100vh;
+}
+
+.cuadrado {
+    width: 150px;
+    height: 180px;
+    position: relative;
+              bottom: 40px;
+              left: 650px;
+}
+.foto-carnet {
+    width: 100%;
+    height: 100%;
+    border: 4px solid black;
+        position: static;
+} 
+#cuadro-central {
+    width: 700px;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    border-radius: 20px;
+}
+#footer {
+    background-color: #000000;
+    text-align: center;
+    position: fixed;
+    bottom: 0px;
+    margin-left: -10px;
+    width: 100dvw;
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+}
+
+#scroll-negroCentrado {
+   margin: 10px;
+   border: 4px solid black;
+   background-color: black;
+    position: relative;
+        left: 65px;
+        bottom: 350px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    position: fixed;
+    left: 20px;            
+    top: 47%;
+}
+#scroll-blancoCentrado {
+   width: 150px;
+   height: 180px;
+   margin: 10px;
+   border: 4px solid black;
+        position: static;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    position: fixed;
+    left: 20px;            
+    top: 53%;
+    
+ }
+#contactos {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#pantalla {
+    min-height: 100vh;
+    
+    
+}
+.boton {
+    background: linear-gradient(145deg, #111111, #000000);
+    border: 2px solid #444444;
+    border-radius: 18px;
+    height: 150px;
+    width: 350px;
+    margin: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.25s ease-in-out;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+}
+.boton:hover {
+    background: linear-gradient(145deg, #1a1a1a, #000000);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.45);
+    border-color: #666666;
+}
+
+.boton:active {
+    transform: translateY(0px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.titulo {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 380%;
+    color: #000000;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+#container {
+    height: 200vh;
+    transition: transform 0.5s ease;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+#inicio, #contactos {
+    height: 100vh;
+}
+#pastillabotones {
+    width: 70px;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    top: 400px;
+    left: -907px;
+    border-radius: 50px;
+    z-index: 0;
+}
